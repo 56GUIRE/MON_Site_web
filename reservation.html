@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            h1{background-image: url('culture.jpeg');
+            background-size: cover;
+            padding: 50px;
+         }
+        </style>
+        <title>reservation d'hotel</title>
+        <meta name="viewport" content="width=device, initial-scale=1.0">
+    </head>
+    <body style="background-image: url('hotel.jpeg');">
+        <h1>Hotel cinq etoiles de Bobo-Dioulasso</h1>
+        <br><br>
+        <h2 style="color:aliceblue">Formulaire d'inscription </h2>
+        <form action="form_action.php" method="post" style="color: white;">
+            NOM:<input type="text" name="FirstName"><br><br>
+            PRENOM:<input type="text" name="LastName"><br><br>
+               <p>SEXE</p>
+                <select name="sexe">
+                    <option value="M">homme</option>
+                    <option value="F">Femme</option>
+                </select><br><br>    
+            AGE:<input type="number" name="hold"><br><br>
+            TEL:<input type="text" name="tlphone"><br><br>
+            MAIL:<input type="text" name="email"><br><br>
+            PAYS D'ORIGINE:<input type="text" name="country"><br><br>
+            VILLE D'ORIGINE:<input type="text" name="city"><br><br>
+            MOTIF DU SEJOUR:<input type="text" name="motif"><br><br>
+            DUREE ESTIMEE DU SEJOUR EN JOURS:<input type="number" name="DEFSEJ"><br>
+               <p>TYPE DE CHAMBRES</p>
+                <select name="chambre">
+                    <option value="L">chambre de luxe</option>
+                    <option value="S">chambre standard</option>
+                </select><br><br>
+            NOMBRE DE CHAMBRES:<input type="number" name="Nchambre"><br><br>
+            <p>NOM D'Hotel</p>
+            <select name="hotel">
+                    <option value="I">IBA Hotel</option>
+                    <option value="S">SABI Hotel</option>
+                    <option value="SI">SISSIMAN Hotel</option>
+                    <option value="O">OASIS L AWAFOSSI Hotel</option>
+                    <option value="D">Hotel DIOULASSOBA</option> 
+                </select><br><br>
+            <input type="submit" name="soumettre" value="soumettre" style="background-color: red;" >
+        </form>
+        <br><br><br>
+        <ul style="color: beige;">
+               <li><a href="Accueil.html" style="color: aliceblue;">Accueil</a></li>
+               <li><a href="Galerie.html" style="color: aliceblue;">Galerie</a></li>
+               <li><a href="Patrimoine.html" style="color: aliceblue;">Patrimoine</a></li>
+        </ul>
+
+    </body>
+</html>
+                    
+

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=divice, initial-scale=1.0">
+<title>Patrimoine de Bobo-Dioulasso</title>
+<style>
+        body {
+            font-family:Arial;
+            background :#f4f4f4;
+            margin:0;
+            padding:0;
+        }
+        h1{
+text-align:center;
+        background:#006633;
+    color:white;
+padding:20px;
+}
+.conteneur{
+    display:flex;
+flex-wrap:wrap;
+justify-content: center;
+gap:20px;
+}
+.carte{
+    background: white;
+    padding: 10px;
+    border-radius:10px;
+
+}
+.carte{
+    width: 300px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.carte{
+width:300px;
+background:white;
+padding:10px;
+border-radius:10px;
+transition: 0.4s;
+animation: apparition 1s ease;
+}
+.carte img{
+    width:300px;
+    height:200px;
+    object-fit:cover;
+}
+.carte:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px gray;
+}
+.carte img{
+    width:100%;
+    height:180px;
+object-fit:cover;
+transition: 0.5s;
+}
+.carte img:hover{
+    transform:scale(1.1);
+}
+@keyframes apparition {
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY,(0);
+    }
+    
+}
+
+</style>
+</head>
+<body>
+<h1>Les sites patrimoniaux de Bobo-Dioulasso</h1>
+<div class="conteneur">
+<div class= "carte">
+<img src="Mosquee.jpg">
+<a href ="Mosquee.html">Grande Mosquée de Bobo-Dioulasso</a>
+</div>
+<div classe="carte"> 
+<img src="Silures sacrés.jpg">
+<a href="Silures sacrés.html"><br></br>Silures Sacrés de Dafra</a>
+</div>
+<div classe="carte">
+<img src="Mussée communal Sogossira Sanou.jpg">
+<a href="Mussée communal Sogossira Sanou.html"><br></br>Mussée communal Sogossira Sanou</a>
+</div>
+<div class="carte">
+<img src="Maison de la culture de Bobo-Dioulasso.jpg">
+<a href="Maison de la culture de Bobo-Dioulasso.html"> Maison de la culture de Bobo-Dioulasso</a>
+</div>
+<div class="carte">
+    <img src="La foret du kou.jpg">
+    <a href="La foret du kou.html">La foret du kou(Guinguette)</a>
+</div>
+<div class="carte">
+    <img src="Le mausolée de Guimbi Ouattara.jpg">
+    <a href="Le mausolée de Guimbi Ouattara.html">Le mausolée de Guimbi Ouattara</a>
+</div>
+<div class="carte">
+    <img src="Place de la Femme.jpg">
+    <a href="Place de la Femme.html">Place de La Femme de Bobo-Dioulasso</a>
+</div>
+<div class="carte">
+    <img src="Gare Ferroviaire.jpg">
+    <a href="Gare Ferroviaire.html">Gare Ferroviaire</a>
+</div>
+<div class="carte">
+    <img src="Village Artisanal de Bobo.jpg">
+    <a href="Village Artisanal de Bobo.html">Village Artisanal de Bobo-Dioulasso</a>
+</div>
+<div class="carte">
+    <img src="Musée de la musique.jpg">
+    <a href="Musée de la musique.html">Musée de la musique</a>
+</div>
+<div class="carte">
+    <img src=" Marchée central.jpg">
+    <a href="Marchée central.html">Marchée central</a>
+</div>
+<div class="carte">
+    <img src="Cathédrale.jpg">
+    <a href="Cathédrale.html">Cathédrale</a>
+</div>
+</div>
+<ul style="color: beige;">
+               <li><a href="Accueil.html">Accueil</a></li>
+               <li><a href="Galerie.html">Galerie</a></li>
+               <li><a href="reservation.html">Réservation</a></li>
+        </ul>
+</body>
+</html>
+
